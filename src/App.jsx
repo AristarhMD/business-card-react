@@ -1,35 +1,67 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+const personImg = "../src/img/laura.png";
 
-function App() {
-  const [count, setCount] = useState(0)
-
+export default function App() {
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
+      <section className="general-info">
+        <div className="img-container">
+          {/* <img
+            src={personImg}
+            alt="image of the person"
+            className="person-img"
+          /> */}
+        </div>
+        <h1 className="person-name">Laura Smith</h1>
+        <p className="person-proffesion">Frontend Developer</p>
+        <p className="person-portfolio">laurasmith.website</p>
+        <div className="person-contact">
+          <button className="btn contact-email">
+            <i className="fa-solid fa-envelope"></i>Email
+          </button>
+          <button className="btn contact-linkedin">
+            <i className="fa-brands fa-linkedin"></i>LinkedIn
+          </button>
+        </div>
+      </section>
 
-export default App
+      <section className="about">
+        <h3 className="about-title">About</h3>
+        <p className="about-text">
+          I am a frontend developer with a particular interest in making things
+          simple and automating daily tasks. I try to keep up with security and
+          best practices, and am always looking for new things to learn.
+        </p>
+        <h3 className="interest-title">Interest</h3>
+        <p className="interest-text">
+          Food expert. Music scholar. Reader. Internet fanatic. Bacon buff.
+          Entrepreneur. Travel geek. Pop culture ninja. Coffee fanatic.
+        </p>
+      </section>
+
+      <section className="social-media">
+        <ul>
+          <li>
+            <a href="#">
+              <i className="fa-brands fa-square-twitter"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i className="fa-brands fa-square-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i className="fa-brands fa-square-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i className="fa-brands fa-square-github"></i>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </>
+  );
+}
